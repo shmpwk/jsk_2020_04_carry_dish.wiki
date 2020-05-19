@@ -14,6 +14,6 @@ roslaunch jsk_pcl_ros sample_icp_registration.launch
 ただ，.bagファイルの方は用意していない．
 なので，現状このサンプルは動かせない．
 
-しかし，そもそも，ICPはやるつもりないので，(referenceとtargetの位置合わせが難しい)から，一旦保留．
+しかし，そもそも，ICPはやるつもりないので，(referenceとtargetの位置合わせが難しい)，一旦保留．
 ### 参考
 [ICPRegistration](https://jsk-docs.readthedocs.io/projects/jsk_recognition/en/latest/jsk_pcl_ros/nodes/icp_registration.html?highlight=icp)
