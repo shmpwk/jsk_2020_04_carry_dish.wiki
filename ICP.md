@@ -11,5 +11,9 @@ roslaunch jsk_pcl_ros sample_icp_registration.launch
   - jsk_pcl_ros_utils/sample/data/bunny.bagに変更
 - 2016-10-26-02-09-51_coffee_cup.pcd
   - jsk_pcl_ros_utils/sample/data/bunny.pcdに変更
+ただ，.bagファイルの方は用意していない．
+なので，現状このサンプルは動かせない．
+
+しかし，そもそも，ICPはやるつもりないので，(referenceとtargetの位置合わせが難しい)から，一旦保留．
 ### 参考
 [ICPRegistration](https://jsk-docs.readthedocs.io/projects/jsk_recognition/en/latest/jsk_pcl_ros/nodes/icp_registration.html?highlight=icp)
