@@ -18,11 +18,6 @@ xtionをつなげてから起動
 - 以下全てpkg="nodelet" type="nodelet"
   - nodeletは，メモリコピー無しでノード間通信を行って通信高速化．
 - jsk_pcl/[OrganizedMultiPlaneSegmentation](https://jsk-docs.readthedocs.io/projects/jsk_recognition/en/latest/jsk_pcl_ros/nodes/organized_multi_plane_segmentation.html?highlight=OrganizedMultiPlaneSegmentation)
-  - 1.Estimate normal us
-  - 2.Conduct connected component analysis to estimate planar regions.
-  - 3.Connect neighbor planes if the normal directions and the borders of the planes are near enough.
-  - 4.Refine plane coefficients of connected planes based on RANSAC. If the areas of the planes after refinement are too small, they will be removed.
-  - These process is implemented in one nodelet in order not to convert pointcloud between PCL and ROS.
   - 1. pcl群からconnected-component analysis(連結成分の抽出 (CCL)は，二値化された画像の連続した領域に対して各領域固
 有の整数値を割り当てる処理)で平面を検出．
   - 2. 複数の平面をセグメンテーション
