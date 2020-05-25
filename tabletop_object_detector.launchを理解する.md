@@ -9,7 +9,7 @@ xtionをつなげてから起動
 
 ## launchファイルの中身をみる
 ### openni driver
-`openni.launch`を起動．このファイル単体では立ち上がらず，yamlファイルが必要．
+`openni.launch`を起動．このファイル単体では立ち上がらず，yamlファイルが必要？
 
 ### visualization
 `openni_tabletop.rviz`を起動．でも，写真を見ると，tabletop？？となる．
